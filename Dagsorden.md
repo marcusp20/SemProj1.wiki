@@ -6,4 +6,5 @@
 
 #27-10-2020
 * Påbegynde kode
+* Fremlægge teori. 
 * 
