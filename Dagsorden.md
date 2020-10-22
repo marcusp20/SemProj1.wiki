@@ -3,3 +3,7 @@
 * Print poster ud.
 * Arbejd på fremlæggelsen.
 * påbegyndelse af projektgrundlag.
+
+#27-10-2020
+* Påbegynde kode
+* 
