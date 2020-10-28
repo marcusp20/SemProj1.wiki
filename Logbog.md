@@ -1,3 +1,62 @@
+## logbog 27/10-2020
+
+Vi planlagde hvad vi skal have færdig til næste gang:
+...
+
+
+Vi begyndt at kigge på "layout af rum", og valgte HQ som midtpunkt, da det er "starten", også byggede vi ud efter det.
+Emil meldte sig frivilligt til at få styr på exists, og rum til næste gang.
+
+derudover gik vi igang med at snakke om hvad de forskellige rum skulle indeholde.
+
+Inventory har vi diskuteret om hvordan den skal virke forhold til Store... Vi har valgt at lave en liste med true/false forhold til hvis item er false, 
+dukker den op i store, og hvis den er true, vil den være i inventory.
+Dette gøres med Hashmap på Player klassen. (listitems).
+
+
+Vi er ikke helt enige omkring at kører alt farming ud fra fields rummet, så den vender vi  tilbage til når vi kan prøve programmet.
+
+
+Alle var mødt op, og samarbejdet gik godt.
+
+
+## logbog 22-10-2020
+
+Dagen startede ud klokken 12 hvor halvdelen mødtes op på uni og den anden halvdel deltog over discord. Vi var lidt forvirrede over hvordan vi lige skulle gribe opgaven an og hvordan vi i det hele taget skulle komme i gang. Vejen fra idéer til kode er en svær process hvor mange overvejelser og designchoices skulle gennemgås. Vi gik herefter i gang med at opridse hvilke slags items, Rooms, og interactebles vi skulle have i vores spil, og lavede UML diagrammer ud fra dette. Vi er dog ikke kommet i gang med at skrive på vores kildekode. 
+
+## logbog 20/10/2020
+
+Dagen startede meget sløvt, der var lidt forvirring omkring hvordan vi skulle gribe opgaven an og hvornår vi skulle starte med at kode løs. Vi tænkte, at vi kunne begynde at udarbejde hvordan vores spil skulle virke, og hvilke rum og objekter vi skulle have implementeret i spillet, samt hvordan de bruges i spillet. Vi undersøgte også nærmere vores underspørgsmål til vores problemformulering, da vi skulle anskaffe viden omkring bæredygtigt landbrug, og hvordan vi formidler det i vores produkt.  
+Vi gav os selv lektier for til 22/10/2020 hvor vi mødes igen, og skal fremlægge for hinanden hvilken viden der er vigtigt at have med i spillet. 
+
+Vi diskuterede hvordan vi implementerer inventar og objektshåndtering. 
+der var 2 muligheder. 
+1. Samle ting op, altså du har en carryingcapacity, og kan smide ting igen. 
+
+2. Objekter som brugeren får muligheder for at bruge, afhængigt af hvilke rum de befinder sig i, og disse objekter er ikke lagrede på spillerens inventar? 
+
+
+## logbog 6/10/2020
+
+Gruppen mødte klokken 9, med 1 sygemeldt.
+Træffet poster valg.
+Uddelt poster dele til præsentation.
+Lavede sidste rettelser til poster.
+
+
+
+## logbog 1/10/2020
+
+Gruppen mødte ind klokken 10, enten gennem et virtuelt medie eller fysisk tilstedeværelse. 
+Færdiglavet problemformulering.
+Færdiglavet poster tekst indhold. - korrikturskrivning 
+Udkast til kunsten og artworket på poster. 
+Vi har lavet tidsplan, Gants tidsplan. 
+
+### Hvordan gik samarbejdet. 
+Fint samarbejde, ingen problemer. 
+
+
 ## logbog 29-09-2020
 
 ### Hvad har gruppe lavet i dag?
