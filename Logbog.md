@@ -1,12 +1,9 @@
 ## Logbog 05/11/2020
 
-Merge all branches
-
-Clean up code. (Move methods, move code to methods, other general fixes ie. spelling & grammar)
-
-Add confirmation messages
-
-No exit from store
+* Merge all branches (@EmilBrach i'm looking at you)
+* Clean up code. (Move methods, move code to methods, other general fixes ie. spelling & grammar)
+* Add confirmation messages
+* No exit from store
 
 
 ## logbog 03/11/2020
