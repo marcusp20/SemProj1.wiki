@@ -1,3 +1,7 @@
+## Logbog 05/11/2020
+
+Add confermation messages
+
 ## logbog 03/11/2020
 
 Mødte klokken 12 i gruppen ved uni. Vi startede med at snakke om hvordan tidsplanen for forløbet skulle være. 
