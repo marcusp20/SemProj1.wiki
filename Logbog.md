@@ -1,7 +1,9 @@
 ## Logbog 05/11/2020
 
 Merge all branches
+
 Clean up code. (Move methods, move code to methods, other general fixes ie. spelling & grammar)
+
 Add confirmation messages
 
 
