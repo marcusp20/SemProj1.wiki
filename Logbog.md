@@ -1,4 +1,4 @@
-##logbog 03/11/2020
+## logbog 03/11/2020
 
 Mødte klokken 12 i gruppen ved uni. Vi startede med at snakke om hvordan tidsplanen for forløbet skulle være. 
 Plan for denne uge til næste uge: Tirsdag 03-11 skal der skrives lidt rapport, og efter det. Kode, kode, kode, kode, kode... Vi stopper torsdag eftermiddag og så skal vores tekstbaserede stort set være funktionelt og klar til brug så vi kan fremlægge det tirsdag den 10. nov. Weekenden skal bruges lidt på rapport, men ellers er gruppen enige om, at vores kildekode kontra rapport skulle have mest fokus. 
