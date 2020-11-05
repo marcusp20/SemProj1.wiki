@@ -1,3 +1,19 @@
+##logbog 03/11/2020
+
+Mødte klokken 12 i gruppen ved uni. Vi startede med at snakke om hvordan tidsplanen for forløbet skulle være. 
+Plan for denne uge til næste uge: Tirsdag 03-11 skal der skrives lidt rapport, og efter det. Kode, kode, kode, kode, kode... Vi stopper torsdag eftermiddag og så skal vores tekstbaserede stort set være funktionelt og klar til brug så vi kan fremlægge det tirsdag den 10. nov. Weekenden skal bruges lidt på rapport, men ellers er gruppen enige om, at vores kildekode kontra rapport skulle have mest fokus. 
+
+Ting vi gerne ville have lavet, og problemer: 
+
+Bevægelse mellem rummene. Liste over spillerinventar. Ventetid på høstning. Ved spilstart, skal mayor sige noget bestemt. NPC's skal laves færdige. Hvordan skal vi kæde rum, interactebles, NPC's og vores player? Hvordan skal den viden, vi har indsamlet til landbrug, helt præcist formidles? 
+
+Mødereferat: 
+Powerpoint præsentation: Sørg for at vores pp bruges til at understøtte det vi siger. 
+
+Hvad laver vi? Problem? Hvordan løser vi? Målsætninger? Reflekteringer? hvad har vi lært? hvad sker der nu, hvad skal vi efter GUI? Underholdende. 
+
+Overvej LateX. 
+
 ## logbog 27/10-2020
 
 Vi planlagde hvad vi skal have færdig til næste gang:
@@ -104,18 +120,3 @@ Gruppen har været igang med at få gruppeprojekt kontakten lavet. Herefter star
 Samarbejdet gik godt, da vi hurtigt fik gruppeprojekt kontakten færdig rimelig hurtigt. Hermed fik vi også startet på at lave problemtræer hvor alle kom med ideer og eventuelle problemer. 
 
 
-###logbog 03/11/2020
-
-Mødte klokken 12 i gruppen ved uni. Vi startede med at snakke om hvordan tidsplanen for forløbet skulle være. 
-Plan for denne uge til næste uge: Tirsdag 03-11 skal der skrives lidt rapport, og efter det. Kode, kode, kode, kode, kode... Vi stopper torsdag eftermiddag og så skal vores tekstbaserede stort set være funktionelt og klar til brug så vi kan fremlægge det tirsdag den 10. nov. Weekenden skal bruges lidt på rapport, men ellers er gruppen enige om, at vores kildekode kontra rapport skulle have mest fokus. 
-
-Ting vi gerne ville have lavet, og problemer: 
-
-Bevægelse mellem rummene. Liste over spillerinventar. Ventetid på høstning. Ved spilstart, skal mayor sige noget bestemt. NPC's skal laves færdige. Hvordan skal vi kæde rum, interactebles, NPC's og vores player? Hvordan skal den viden, vi har indsamlet til landbrug, helt præcist formidles? 
-
-Mødereferat: 
-Powerpoint præsentation: Sørg for at vores pp bruges til at understøtte det vi siger. 
-
-Hvad laver vi? Problem? Hvordan løser vi? Målsætninger? Reflekteringer? hvad har vi lært? hvad sker der nu, hvad skal vi efter GUI? Underholdende. 
-
-Overvej LateX. 
