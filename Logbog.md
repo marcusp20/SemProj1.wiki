@@ -5,6 +5,7 @@ Merge all branches
 Clean up code. (Move methods, move code to methods, other general fixes ie. spelling & grammar)
 
 Add confirmation messages
+No exit from store
 
 
 ## logbog 03/11/2020
