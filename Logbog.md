@@ -1,5 +1,5 @@
 ## Logbog 12/11/2020
-#Hvad har vi lavet:
+Hvad har vi lavet:
 
 Idag har snakket om GUI, og gjort os nogle overvejelser omkring hvordan det skal se ud.
 
