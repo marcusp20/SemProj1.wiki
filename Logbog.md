@@ -1,6 +1,15 @@
+## Logbog 12/11/2020
+
+###
+.
+
+## Logbog 10/11/2020
+
+Pres...
+
 ## Logbog 05/11/2020
 
-### Skal laves får pres (forhåbentlig)
+### Skal laves før pres (forhåbentlig)
 * Merge all branches (@EmilBrach i'm looking at you)
 * Clean up code. (Move methods, move code to methods, other general fixes ie. spelling & grammar)
 * Add confirmation messages
