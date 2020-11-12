@@ -1,5 +1,18 @@
 ## Logbog 12/11/2020
+#Hvad har vi lavet:
 
+Idag har snakket om GUI, og gjort os nogle overvejelser omkring hvordan det skal se ud.
+
+Vi har fået udfyldt vores Trello omkring Todo's og mangler.
+
+aftalt spillereglerne for Trello, så ingen er i tvivl, samt diskuteret lektier,
+Alle skal have skrevet noget til rapporten til næste tirsdag hvor vi mødes igen, dette skyldes at vi har indset vi er lettere bagud,
+og skal have indhentet det sidste.
+
+
+Fremmødte:
+Alle på nær af Oliver er mødt op ude på skolen,
+Oliver har desværre været i nærheden af en Corona Konstateret, og derfor deltog han over Discord.
 ###
 .
 
