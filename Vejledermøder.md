@@ -18,6 +18,8 @@ Pas på med den teori der følger fx i vores tilfælde med landbrug, det skal ik
 
 Tænk på hvad det vigtigste for læseren er. Lad være med at skrive om hvordan at skovrydning er et kæmpe problem og grundvandet i 70 % af verden er forurenet. 
 
+hvorfor har vi gjort de ting vi har gjort? hvordan er tingene anvendt, hvad kunne ellers benyttes? 
+
 ## Vejledermøde 27-10-2020
 
 1. Vi skal holde i mente at formålet med rapporten er at skabe værdi for læseren (Det vil sige at kommer med hvorfor vi har taget vores beslutninger, ikke hvorfor har vi tænkt som vi har tænkt (tankegang)
