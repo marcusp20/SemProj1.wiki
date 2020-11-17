@@ -18,7 +18,7 @@ Pas på med den teori der følger fx i vores tilfælde med landbrug, det skal ik
 
 Tænk på hvad det vigtigste for læseren er. Lad være med at skrive om hvordan at skovrydning er et kæmpe problem og grundvandet i 70 % af verden er forurenet. 
 
-hvorfor har vi gjort de ting vi har gjort? hvordan er tingene anvendt, hvad kunne ellers benyttes? 
+hvorfor har vi gjort de ting vi har gjort? hvordan er tingene anvendt, hvad kunne ellers benyttes? Hvorfor valget vi IKKE at benytte noget bestemt. 
 
 ## Vejledermøde 27-10-2020
 
