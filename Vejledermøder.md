@@ -20,6 +20,10 @@ Tænk på hvad det vigtigste for læseren er. Lad være med at skrive om hvordan
 
 hvorfor har vi gjort de ting vi har gjort? hvordan er tingene anvendt, hvad kunne ellers benyttes? Hvorfor valget vi IKKE at benytte noget bestemt. 
 
+rapport skal fylde mellem 25-30 sider, ekskl bilag. 
+
+
+
 ## Vejledermøde 27-10-2020
 
 1. Vi skal holde i mente at formålet med rapporten er at skabe værdi for læseren (Det vil sige at kommer med hvorfor vi har taget vores beslutninger, ikke hvorfor har vi tænkt som vi har tænkt (tankegang)
