@@ -22,7 +22,11 @@ hvorfor har vi gjort de ting vi har gjort? hvordan er tingene anvendt, hvad kunn
 
 rapport skal fylde mellem 25-30 sider, ekskl bilag. 
 
-
+Kodebeskrivelse: 
+Formål 
+eksampel
+beskrivelse
+fx: Vi har en klasse til inventory. Formål: Håndter inventory. eksempel: getInventory, hvis relevant kode. beskrivelse: Vi skal ikke nødvendigvis skrive hvorfor vi gjorde som vi gjorde når vi beskriver vores kode, vi skal bare beskrive hvad koden gør. 
 
 ## Vejledermøde 27-10-2020
 
