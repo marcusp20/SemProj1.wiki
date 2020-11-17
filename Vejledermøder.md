@@ -16,6 +16,23 @@
 1. En høtyv skal bores igennem spiller (hvis man benytter for mange pesticider) (et krav som skal opfyldes og en måde at tjekke det på)
 2. Acceptance testen tester en del af spillet og ser om funktionaliteten fungerer.
 
-*
 
-*
+## Vejledermøde 17-11-2020 i klassen 
+
+
+Noter dertil: 
+
+https://odin.sdu.dk/sitecore/index.php?a=searchfagbesk&bbcourseid=t510027101-1-e20
+
+Vores centrum i rapporten er problemorienteret arbejde. Vores udgangspunkt ligger i de 15 verdensmål.
+Vi skal være opmærksomme på at målbeskrivelsen lægger fokus på problemorienteret projektarbejde, samarbejde med gruppemedlemmer og afrapportere resultatet af dette arbejde. 
+
+
+Brug mindre tid på at arbejde med ting uden for pensum? Øhm
+
+Husk vores tid vi skriver i. Skriv i datid. 
+
+Brug mindre tid på at forklare selve problemet vi arbejder med.
+Pas på med den teori der følger fx i vores tilfælde med landbrug, det skal ikke så meget med i rapporten, og så kan man have noget teori bilag ved siden af. 
+
+Tænk på hvad det vigtigste for læseren er. Lad være med at skrive om hvordan at skovrydning er et kæmpe problem og grundvandet i 70 % af verden er forurenet. 
