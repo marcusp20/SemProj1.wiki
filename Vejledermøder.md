@@ -6,7 +6,7 @@ Spurgte om evt. visning af rapporteksempel (men Jeppe siger det ikke er ideelt h
 
 Spørgsmål til krav: Lav evt. funktionelle krav/ikke funktionelle krav.
 
-Få lavet UML DIAGRAM
+Få lavet UML DIAGRAM LAD VÆRE MED STORT UML DIAGRAM
 
 Jeppe påpeger at teksten skal være læselig (husk man kan ikke gå til eksamen i UML), man skal bruge det som et værktøj til at illustrere.
 
