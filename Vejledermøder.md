@@ -1,3 +1,18 @@
+## Vejledermøde 24-11-2020
+
+Vi fremviste kode til Jeppe.
+Spurgte om evt. visning af rapporteksempel (men Jeppe siger det ikke er ideelt her i starten, da det bliver lidt for copy/paste)
+Spørgsmål til krav: Lav evt. funktionelle krav/ikke funktionelle krav.
+Få lavet UML DIAGRAM
+Jeppe påpeger at teksten skal være læselig (husk man kan ikke gå til eksamen i UML), man skal bruge det som et værktøj til at illustrere.
+Husk rapporten er en rapporting (forklarende, ikke informerende).
+Beskriv hvad der skal til rent grafisk for at holde den røde tråd (fokuser på kerneflower, en storyark)
+En tip fra jeppe (Prøv at byg storylinen grafisk).
+Lav måske en movement tutorial.
+(Hvis vi ikke når at få noget med, men det var meningen) kan vi bringe det op i eksamen, og evt. vise konceptet. (så som quizzen).
+
+
+
 ## Vejledermøde 17-11-2020 i klassen 
 
 
