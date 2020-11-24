@@ -1,3 +1,21 @@
+## Logbog 24/11/2020
+Hvad har vi lavet:
+Idag har vi været igang med at få styr på GUI, samt skrevet noget rapport.
+derudover har vi snakket om hvor langt vi er, og hvordan vi kommer i mål.
+
+ellers har vi lagt en dagsplan:
+
+TODO:
+1. Få styr på GITHUB (ryd op).
+2. Logbøger - FÅ STYR PÅ DEM.
+3. Layout - Scenebuilder.
+4. Få GUI?? Objekter - Visuel præsentation.
+5. Fix bugs and todo's
+6. afgræns
+
+
+
+
 ## Logbog 12/11/2020
 Hvad har vi lavet:
 
