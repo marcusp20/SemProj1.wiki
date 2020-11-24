@@ -13,6 +13,10 @@ TODO:
 5. Fix bugs and todo's
 6. afgræns
 
+Fremmødte:
+Alle var mødt op og glade.
+Samarbejdet gik fint.
+
 
 
 
