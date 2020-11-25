@@ -71,3 +71,65 @@ fx: Vi har en klasse til inventory. Formål: Håndter inventory. eksempel: getIn
 2. Acceptance testen tester en del af spillet og ser om funktionaliteten fungerer.
 
 
+## Vejledermøde 29-09-2020
+
+vi har gennemgået vejlederaftale, og denne skal udskrives til næste gang.
+
+
+derefter snakkede vi om Problemformulering:
+Brug f.eks. spørgeskema før og efter til undersøgelse om løsning af problemet er aktuelt.
+
+istedet for at spørge "hvordan", i problemformuleringen kan/skal vi spørg med "kan man".
+Underspørgsmål skal underbygge hovedspørgsmålet
+
+
+Postersession skal være klar på tirsdag!
+Poster skal se Nice ud! brug tiden til at lave en flot en !
+der kommer noget Feedback efter præsentation, som skal rettes til fredag.
+
+projektgrundlaget tæller 30% af den endelige karakter.
+
+
+Tip og Fif:
+Rapport: vær bevidste omkring de begrænsninger der skulle være.
+f.eks. Vi er i begrænsningen af vi stortset kun kan lave et læringsspil.
+
+Afgrænsning:
+kan være svært af finde f.eks. landmænd til at tage testen, og derfor f.eks. afgrænse til familie og venner.
+
+
+
+
+
+## Vejledermøde 22/09-2020
+
+Referat af Vejleder-møde
+1. Vi skal lave referat til hvert vejleder-møde.
+2. Vi skal oprætte en gruppe i Microsoft Teams, alle gruppens medlemmer skal være med, 
+   og vi skal invitere vores vejleder - Jeppe, via jep@mmmi.sdu.dk
+3. For hvert vejleder-møde skal vi oprette og sende en kalender invitation via Outlook til Jeppe, senest fredagen inden næste møde.
+  3.a Jeppe skal også sendes information ang. lokale og en agenda for mødet.
+4. Vejledningstidspunktet ligger som udgangspunkt fra 16:40 til 17:15 om tirsdagen.
+5. Vi skal have udarbejdet en vejlederaftale
+6. Vi skal uploade vejlederaftale og sammenarbejdsaftale(gruppe kontrakt) til Github
+  6.a Jeppe skal inviteres til vores git-repository
+7. Sygdom og udeblivelse fra vejleder-møder skal registreres. 
+  7.a Derfor skal vi melde det til Jeppe via mail: jep@mmmi.sdu.dk tidligts muligt.
+8. Vi er blevet opfordret til at oprette et Git-repository hurtigst muligt.
+9. Logbog føres via git.
+10. Det nævnes at problemformuleringen er det sværeste i projektet.
+  10.a Det uddybes at: 
+    - En problemformulering har løst formen: "Kan man løse: problem x, ved at gøre: løsning y"
+    - Det er SUPER VIGTIG at problemformuleringen er kvantificerbar - man skal kunne måle på hvor god ens løsning er.
+11. Der påpeges at Logbogen er virkelig vigtig for problemanalyse-fasen!
+  11.a I rapporten, og til eksamen skal vi kunne redegøre for vores valg, fremgang, metoder og meget meget mere.
+  11.b Alle faserne i projektet er vigtigt til eksamen, ikke kun det færdige produkt.
+    11.b.1 "Husk på, at kurset er "semester projekt" - det handler om at vi lære hvordan man laver projekter. 
+           Det er et meta-fag, hvor indholdet af raporten kun er vigtig i form af, hvor godt den reflektere, at vi har lært det som
+           kurset har skulle lære os." - referant marcus' noter
+12. Projektet er "frit", men har et låst domæne og låst løsningsmoddel.
+  12.a Domænet: Det skal handle om FN's 17 verdensmål.
+  12.b Løsningsmoddel: Vi skal lave et spil, baseret på world of Zuul
+
+
+
