@@ -74,7 +74,7 @@ Vi planlagde hvad vi skal have færdig til næste gang:
 
 
 Vi begyndt at kigge på "layout af rum", og valgte HQ som midtpunkt, da det er "starten", også byggede vi ud efter det.
-Emil meldte sig frivilligt til at få styr på exists, og rum til næste gang.
+Emil meldte sig frivilligt til at få styr på exits, og rum til næste gang.
 
 derudover gik vi igang med at snakke om hvad de forskellige rum skulle indeholde.
 
@@ -100,7 +100,7 @@ Vi gav os selv lektier for til 22/10/2020 hvor vi mødes igen, og skal fremlægg
 
 Vi diskuterede hvordan vi implementerer inventar og objektshåndtering. 
 der var 2 muligheder. 
-1. Samle ting op, altså du har en carryingcapacity, og kan smide ting igen. 
+1. Samle ting op, altså du har en carrying capacity, og kan smide ting igen. 
 
 2. Objekter som brugeren får muligheder for at bruge, afhængigt af hvilke rum de befinder sig i, og disse objekter er ikke lagrede på spillerens inventar? 
 
@@ -116,8 +116,8 @@ Lavede sidste rettelser til poster.
 
 ## logbog 1/10/2020
 
-Gruppen mødte ind klokken 10, enten gennem et virtuelt medie eller fysisk tilstedeværelse. 
-Færdiglavet problemformulering.
+Gruppen mødte ind klokken 10, enten gennem et virtuelt medie(discord) eller fysisk tilstedeværelse. 
+Vi fik færdiglavet problemformulering.
 Færdiglavet poster tekst indhold. - korrikturskrivning 
 Udkast til kunsten og artworket på poster. 
 Vi har lavet tidsplan, Gants tidsplan. 
@@ -129,7 +129,9 @@ Fint samarbejde, ingen problemer.
 ## logbog 29-09-2020
 
 ### Hvad har gruppe lavet i dag?
-Gruppen startede ud klokken 930 med at lave en brainstorm over de problemer der er på det valgte verdensmål. 
+Gruppen startede ud klokken 930, Vi startede med at kigge på de ting verdensmål vi havde besluttet at kigge nærmere på, og endte ud med FN verdensmål 15, da alle i gruppen var enige om
+at dette kunne blive et interessant emne.
+derfra begyndte vi at lave en brainstorm over de problemer der er på det valgte verdensmål. 
 
 
 
@@ -165,11 +167,11 @@ Vi har ramt en fin balance af at dele opgaverne op og snakke i fællesskab om de
 ## logbog 22/9/20
 
 Hvad har gruppet lavet idag:
-Gruppen har været igang med at få gruppeprojekt kontakten lavet. Herefter startet  vi med, at finde hvilken af de FN-verdensmål der så interessante ud individuelt. Hvor vi efterfølgende diskuteret og begrænset hvilken FN verdensmål, som var interessant at arbejde med. Til alle de begrænset FNs verdensmål der var, lavet vi et problemtræ, hvor vi startet med ideer og hvilken problemer der kan være.
+Gruppen har været igang med at få gruppeprojekt kontakten lavet. Herefter startet  vi med, at finde hvilken af de FN-verdensmål der så interessante ud individuelt. Hvor vi efterfølgende diskuteret og begrænset hvilken FN verdensmål, som var interessant at arbejde med. Til alle de begrænset FNs verdensmål der var, lavet vi et problemtræ, hvor vi startede med ideer og hvilken problemer der kan være.
 
 
 
 ### Hvordan gik samarbejdet:
-Samarbejdet gik godt, da vi hurtigt fik gruppeprojekt kontakten færdig rimelig hurtigt. Hermed fik vi også startet på at lave problemtræer hvor alle kom med ideer og eventuelle problemer. 
+Samarbejdet gik godt, da vi hurtigt fik gruppeprojekt kontakten færdig. Hermed fik vi også startet på at lave problemtræer hvor alle kom med ideer og eventuelle problemer. 
 
 
