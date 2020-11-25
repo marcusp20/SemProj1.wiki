@@ -1,4 +1,20 @@
-## Logbog 24/11/2020
+## Logbog 25/11-2020
+
+Vi mødte op kl 15 og gik igang med at arbejde, Claus gik igang med at skrive rapport.
+Oliver og Emil gik igang med at arbejde med GUI, og få implementeret, Oliver havde succes med at lave kollision så vi kan styre hvor
+player må gå, og ikke må gå.
+derudover fik Emil og Oliver gik også igang med at få styr på "start screen (new game / Load game)" 
+
+Joachim gik igang med at ryde op i GITHUB, da vores logbøger og vejleder referater lå i øst og vest.
+
+
+Fremmødte:
+Alle på nær af Marcus og Philip var mødt op. de to udebliver var desværre syge.
+
+Samarbejdet gik fint.
+
+
+## Logbog 24/11-2020
 Hvad har vi lavet:
 Idag har vi været igang med at få styr på GUI, samt skrevet noget rapport.
 derudover har vi snakket om hvor langt vi er, og hvordan vi kommer i mål.
