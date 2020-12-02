@@ -1,3 +1,7 @@
+## Logbog 2/12-2020
+
+Joachim, Claus og Olver mødte fysisk, og Marcus var med på discord. Dre blev arbejdet på field visuals, quiz dialog og npc i gui. Næste gang skal der merges fra andre branches.
+
 ## Logbog 25/11-2020
 
 Vi mødte op kl 15 og gik igang med at arbejde, Claus gik igang med at skrive rapport.
