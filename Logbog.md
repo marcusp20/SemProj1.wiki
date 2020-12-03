@@ -1,3 +1,7 @@
+## logbog 3/12-2020
+
+Alle i gruppen mødte ind online over discord, hvor vi gik igang med at merge vores forskellige grene til master. Der var lidt konflikter i merging og nogle uventede små problemer, men ellers blev det klaret og vi har alle en updatet master der er nogenlunde bugfree. Gruppen blev enige om, at fortsætte hver især på egen hånd med kodning, hvor vi skriver os på en to do fra Trello. Efter dette ville gruppen mødes igen senere på dagen og snakke om de ting de har fået lavet, evt diskutere de beslutninger der er foretaget. 
+
 ## Logbog 2/12-2020
 
 Joachim, Claus og Olver mødte fysisk, og Marcus var med på discord. Dre blev arbejdet på field visuals, quiz dialog og npc i gui. Næste gang skal der merges fra andre branches.
