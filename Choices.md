@@ -21,4 +21,36 @@ Vi diskuterede hvilke afgrænsninger der skulle laves på emnerne og hvilke der 
 
 * Hvordan kan man reducere den virkning som landbruget har på dets økosystemer uden at forværre vilkårene, ved hjælp af et formidlingsspil?
 
-8. 
+Efter nærmere kig på opgavebeskrivelsen dannede vi en 3. problemformulering som overholdte kravene bedre ifht. de forrige udkast. 
+
+Vi endte med følgende:
+Kan vi forøge viden om bæredygtigt landbrug, og handlemuligheder for landmænd i et formidlings spil?  
+
+Efter en masse indbyrdes dialog og konsultation med vores vejleder mht. vores problemformulering, blev det til det endelige resultat.
+
+8. Efter kodning begyndte, diskuterede vi hvilke rum vores produkt skulle indeholde, altså hvad der virkede relevant ifht. verdensmålet (FN-15).
+Vi diskuterede hvordan vi implementerer inventar og objektshåndtering. der var 2 muligheder.
+
+* Samle ting op, altså du har en carrying capacity, og kan smide ting igen.
+
+* Objekter som brugeren får muligheder for at bruge, afhængigt af hvilke rum de befinder sig i, og disse objekter er ikke lagrede på spillerens inventar?
+
+Produktet endte med at være baseret på mulighed nummer 2, da vi kunne kombinere en række kommandoer, afhængigt af hvilket rum vi befandt os i.
+
+9. Vi brainstormede over alle de ting som vi associerede med en farm, og derfra lavede vi en liste med ting man skulle kunne interegere med (interactables), samt hvilke rum spillet skulle indeholde **(henvis til vores krav)** og hvilke items.
+
+10. Vi begyndt at kigge på "layout af rum", og valgte HQ som midtpunkt, da det er "starten", også byggede vi ud efter det. 
+
+Inventory har vi diskuteret om hvordan den skal virke forhold til Store... Vi har valgt at lave en liste med true/false forhold til hvis item er false, dukker den op i store, og hvis den er true, vil den være i inventory. Dette gøres med Hashmap på Player klassen. (listitems).
+
+Vi er ikke helt enige omkring at kører alt farming ud fra fields rummet, så den vender vi tilbage til når vi kan prøve programmet.
+
+11. Efter at have idéen til spillet på plads, og en god række tanker til implementeringen, satte vi en række krav til vores spil (**KIG PÅ FUNKTIONELLE OG IKKE FUNKTIONELLE**). 
+* Bevægelse mellem rummene. 
+* Liste over spillerinventar. 
+* Ventetid på høstning. 
+* Ved spilstart, skal mayor sige noget bestemt.
+
+12. Vi beslutter os for at holde overblik over vores process (hvilke ting der skal ordnes og hvem der står for hvad) at benytte resourcen Trello(find det reelle navn på denne type resource (kanban board?)) til dette.
+
+13. 
