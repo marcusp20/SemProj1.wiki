@@ -31,11 +31,10 @@ ellers har vi lagt en dagsplan:
 
 TODO:
 1. Få styr på GITHUB (ryd op).
-2. Logbøger - FÅ STYR PÅ DEM.
-3. Layout - Scenebuilder.
-4. Få GUI?? Objekter - Visuel præsentation.
-5. Fix bugs and todo's
-6. afgræns
+2. Layout - Scenebuilder.
+3. Få GUI?? Objekter - Visuel præsentation.
+4. Fix bugs and todo's
+5. afgræns
 
 Fremmødte:
 Alle var mødt op og glade.
