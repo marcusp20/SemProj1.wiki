@@ -1,3 +1,58 @@
+## Vejledermøde 15-12-2020 (Sidste vejledning før aflevering af rapport)
+
+Vi snakker om forløbet (Fra hvilke forventninger man havde til grafikken da vi lige begyndte og de forestillinger vi havde til det).
+
+Personlige logbog skal vedhæftes som bilag
+
+Vi spørger jeppe om krav (er det noget for sig selv osv.) -> Han siger vi lave nogen krav overordnet til projektet.
+
+Derefter under 1 iteration (hovedafsnittet) laver vi et underafsnit med de krav vi har sat til 1. iteration.
+
+Det samme skal gøres med 2. iteration. 
+
+Jeppe påpeger at dette gør at vi kan referere referere til iterationerne i deres enkelte delkonklusioner.
+
+Pas på at kigge på rapport-eksemplet ( det er en 2. iteration rapport).
+
+Vores hovedafsnit skal være 1. iteration og 2. iterations afsnittende.
+
+I diskussionsafsnittet skal vi hæve os over projektet, og kigge på det som en helhed. Herunder skal vi spørge os selv om der er nogle ting som vi under andre forudsætninger havde kunne gøre anderledes. Vi skal altså danne et diskussionsperspektiv, som handler om selve problemorienteret projektarbejde. F.eks hvis vi havde haft adgang til landmænd til at teste vores spil (hvad havde vi så gjort anderledes).
+
+Hvad hvis vi havde haft en landmand i gruppen (hvad havde vi måske gjort anderledes)? (hvis vi kommer med god diskussion skal han nok bringe det op).
+
+Konklusionsafsnittet skal handle rigtig meget om problemformuleringen (har vi opfyldt den og besvaret vores underspørgsmål).
+
+(TIP TIL GENNEMLÆSNING AF RAPPORT)
+
+Sæt jer i par og læs op for hinanden, fordi så udfylder hjernen ikke automatisk de huller i sætningerne der måske er. (ved at tage det ud af kontekst finder man nogle ting som ikke nødvendigvis giver mening).
+
+**Vi skal op til eksamen d. 27 KL 12:45 (ish)**
+
+Vi mødes lidt inden på zoom og får et link til Jeppes zoom lokale (mødes nok 15-20 min inden og laver kamera og lydtest).
+
+Herefter flyttes vi ud i en lobby i zoom, hvor vi bliver hentet ind alle sammen til en gruppe præsentation. (den skal forberedes til at være virtuel).
+
+Der er en som skal dele skærm til powerpoint og vise kode. Præsentation skal vare i 25 minutter og der kommer spørgsmål.
+
+Derefter flyttes vi ud i lobby igen, hvor vi hentes ind en efter en.
+
+Så bliver vi sendt ud igen. (når alle så har været inde bliver vi kaldt ind alle sammen og får en fælles karakter eller en efter en, det bestemmer vi selv.
+
+Med corona er det påvist at dobbelt så mange snyder med eksamen, så der er udgivet en række retningslinjer.
+
+Ved mistanke om snyd kan de bede en om at rejse sig op og dreje sig rundt etc. 
+
+Jeppe skal nok sende et link og en fin beskrivelse.
+
+Har vi noget individuelt eller noget med eksamen, kan vi skrive til Jeppe på teams. (han skal nok svare hvis der bliver noget).
+
+
+
+
+
+
+
+
 ## Vejledermøde 24-11-2020
 
 Vi fremviste kode til Jeppe.
