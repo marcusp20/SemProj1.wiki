@@ -11,7 +11,7 @@
 
 ## Problemtræ
 
-![Problemtræ](https://raw.githubusercontent.com/marcusp20/SemProj1/master/Bilag/problemtræ.png)
+![Problemtræ](https://raw.githubusercontent.com/marcusp20/SemProj1/master/Bilag/Problemtr%C3%A6.png)
 
 ## Game.processCommand
 udklip af processCommand metoden fra 1. iteration af projektet.
