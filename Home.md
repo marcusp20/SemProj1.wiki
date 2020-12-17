@@ -1,1 +1,1 @@
-Welcome to the SemProj1 wiki!
+Welcome to Bilaggg (insert jysk accent)
