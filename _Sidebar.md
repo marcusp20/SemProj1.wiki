@@ -2,7 +2,7 @@
 * [Rapport: Bilag](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag)
   * [Brainstorm](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#brainstorm)
   * [Problemtræ](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#problemtr%C3%A6)
-  * [processCommand](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#problemtr%C3%A6)
+  * [processCommand](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#gameprocesscommand)
   * [checkCollision](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#movementhandlercheckcollision)
 * [Logbog - fælles](https://github.com/marcusp20/SemProj1/wiki/Logbog)
 * [Personlige logbøger](https://github.com/marcusp20/SemProj1/wiki/Personlige-logb%C3%B8ger)
