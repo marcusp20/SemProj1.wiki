@@ -1,9 +1,9 @@
-[Home](https://github.com/marcusp20/SemProj1/wiki)
-
-[Rapport: Bilag](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag)
-
-[Logbog - fælles](https://github.com/marcusp20/SemProj1/wiki/Logbog)
-
-[Personlige logbøger](https://github.com/marcusp20/SemProj1/wiki/Personlige-logb%C3%B8ger)
-
-[Vejledermøder Referater](https://github.com/marcusp20/SemProj1/wiki/Vejlederm%C3%B8der)
+* [Home](https://github.com/marcusp20/SemProj1/wiki)
+* [Rapport: Bilag](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag)
+  * [Brainstorm](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#brainstorm)
+  * [Problemtræ](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#problemtr%C3%A6)
+  * [Game.processCommand()](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#problemtr%C3%A6)
+  * [MovementHandler.checkCollision()](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#movementhandlercheckcollision)
+* [Logbog - fælles](https://github.com/marcusp20/SemProj1/wiki/Logbog)
+* [Personlige logbøger](https://github.com/marcusp20/SemProj1/wiki/Personlige-logb%C3%B8ger)
+* [Vejledermøder Referater](https://github.com/marcusp20/SemProj1/wiki/Vejlederm%C3%B8der)
