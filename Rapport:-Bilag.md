@@ -10,6 +10,8 @@
 ***
 
 ## Game.processCommand
+udklip af processCommand metoden fra 1. iteration af projektet.
+Denne bliver benyttet i begge iterationer af spillet, men så sådan ud da ingen GUI var blevet implementeret.
 
 ![processCommandV1](https://raw.githubusercontent.com/marcusp20/SemProj1/master/Bilag/processCommandv1.png)
 
