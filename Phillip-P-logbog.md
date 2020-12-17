@@ -1,7 +1,8 @@
 ## logbog 3/12-2020
 
 Der er snart frist for aflevering af 2. iteration, så vi har lidt småtravlt, derfor blev vi enige om at splitte arbejdet op. Dette gjorde at alle sad og arbejdede med noget hver for sig, hvis der var behov for hjælp skrev de og så mødte man på discord.
-Jeg tror vi alle føler at vi skulle have benyttet os af denne metode meget før, da vi stort set har fået lavet størstedelen af projektet henover weekenden.
+
+Jeg tror vi alle føler at vi skulle have benyttet os af denne metode meget før, da vi stort set har fået lavet størstedelen af produktet henover weekenden.
 
 ## Logbog 2/12-2020
 
