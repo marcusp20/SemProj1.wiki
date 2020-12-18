@@ -80,7 +80,7 @@ Det samme problem opstod da vi skulle til at have grafisk interface på, da vi a
 
 ## Yderligere refleksioner over forløbet? 
 Det har været rigtig spændende og sjovt, men samtidig frustrerende og stressende at være med i dette projekt, og jeg har helt sikkert lært en masse om både projektarbejde, og samarbejde. Samtidig har jeg fået nogle erfaringer og værktøjer som jeg kan tage med mig til fremtidige projekter.
-Vi fik hurtigt en tradition om at tage et spil Scribbl.io, som er et online Tegn og gæt, det gav en god arbejdsmoral, og blev hurtigt dagens højdepunkt. Scribbl har helt sikkert været det bedste ved dette forløb..
+
 
 ***
 
