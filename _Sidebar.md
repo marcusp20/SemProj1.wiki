@@ -5,6 +5,7 @@
   * [Gaant Diagram](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#gaant-diagram)
   * [processCommand](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#gameprocesscommand)
   * [checkCollision](https://github.com/marcusp20/SemProj1/wiki/Rapport:-Bilag#movementhandlercheckcollision)
+  * [Kontrol Skema](https://github.com/marcusp20/SemProj1/wiki/Kontrolskema)
 * [Test resultater](https://github.com/marcusp20/SemProj1/wiki/Test-resultater)
 * [Logbog - fælles](https://github.com/marcusp20/SemProj1/wiki/Logbog)
 * [Personlige logbøger](https://github.com/marcusp20/SemProj1/wiki/Personlige-logb%C3%B8ger)
