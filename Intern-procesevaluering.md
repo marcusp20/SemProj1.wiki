@@ -133,7 +133,7 @@ I alt var jeg glad for forløbet, da jeg aldrig følte mig super presset.
 
 ***
 
-# Philllip 
+# Phillip 
 ## Hvad var godt og hvad var mindre godt i gruppearbejdet? 
 
 Arbejdsfordeling har været super god, og der er ikke nogen som ikke har ville lave deres del, hvilket har sat en super god arbejdsmoral. Overordnet set har gruppearbejdet været super godt, alle har været gode til at hjælpe hinanden og supplere.
