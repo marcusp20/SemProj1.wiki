@@ -16,3 +16,4 @@
   * [Marcus](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#marcus)
   * [Oliver](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#Oliver)
   * [Phillip](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#phillip)
+* [Gruppe kontrakt](https://github.com/marcusp20/SemProj1/wiki/Gruppe-kontrakt)
