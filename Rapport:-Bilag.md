@@ -19,6 +19,11 @@ Denne bliver benyttet i begge iterationer af spillet, men så sådan ud da ingen
 
 ![processCommandV1](https://raw.githubusercontent.com/marcusp20/SemProj1/master/Bilag/processCommandv1.png)
 
+***
+
+## Gaant Diagram
+
+![GaantDiagram](https://raw.githubusercontent.com/marcusp20/SemProj1/master/Bilag/GaantDiagram.PNG)
 
 ***
 
