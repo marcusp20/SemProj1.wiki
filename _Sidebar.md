@@ -13,4 +13,4 @@
   * [Joachim](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#joachim-baumannn)
   * [Marcus](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#marcus)
   * [Oliver](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#Oliver)
-  * [Philip](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#philip)
+  * [Phillip](https://github.com/marcusp20/SemProj1/wiki/Intern-procesevaluering#phillip)
